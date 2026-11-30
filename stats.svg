@@ -8,29 +8,29 @@
   }
 </style>
 <text x="20" y="34" class="label">Contributions (last year)</text>
-<text x="400" y="34" class="value" text-anchor="end">18</text>
+<text x="400" y="34" class="value" text-anchor="end">20</text>
 <text x="20" y="60" class="label">Public repositories</text>
-<text x="400" y="60" class="value" text-anchor="end">3</text>
+<text x="400" y="60" class="value" text-anchor="end">4</text>
 <text x="20" y="86" class="label">Stars earned</text>
-<text x="400" y="86" class="value" text-anchor="end">3</text>
+<text x="400" y="86" class="value" text-anchor="end">4</text>
 <text x="20" y="112" class="label">Followers</text>
 <text x="400" y="112" class="value" text-anchor="end">2</text>
 <clipPath id="bar"><rect x="20" y="144" width="380" height="8" rx="4"/></clipPath>
 <g clip-path="url(#bar)">
-<rect x="20.0" y="144" width="186.2" height="8" fill="#e34c26"/>
-<rect x="206.2" y="144" width="179.0" height="8" fill="#f1e05a"/>
-<rect x="385.3" y="144" width="12.8" height="8" fill="#3572A5"/>
-<rect x="398.0" y="144" width="1.0" height="8" fill="#89e051"/>
-<rect x="399.0" y="144" width="1.0" height="8" fill="#C1F12E"/>
+<rect x="20.0" y="144" width="168.0" height="8" fill="#355570"/>
+<rect x="188.0" y="144" width="93.2" height="8" fill="#e34c26"/>
+<rect x="281.2" y="144" width="89.6" height="8" fill="#f1e05a"/>
+<rect x="370.9" y="144" width="27.4" height="8" fill="#3572A5"/>
+<rect x="398.2" y="144" width="1.8" height="8" fill="#478CBF"/>
 </g>
-<circle cx="25" cy="168" r="5" fill="#e34c26"/>
-<text x="35" y="172" class="label">HTML 49%</text>
-<circle cx="116" cy="168" r="5" fill="#f1e05a"/>
-<text x="126" y="172" class="label">JavaScript 47%</text>
-<circle cx="261" cy="168" r="5" fill="#3572A5"/>
-<text x="271" y="172" class="label">Python 3%</text>
-<circle cx="370" cy="168" r="5" fill="#89e051"/>
-<text x="380" y="172" class="label">Shell 0%</text>
-<circle cx="470" cy="168" r="5" fill="#C1F12E"/>
-<text x="480" y="172" class="label">Batchfile 0%</text>
+<circle cx="25" cy="168" r="5" fill="#355570"/>
+<text x="35" y="172" class="label">GDScript 44%</text>
+<circle cx="152" cy="168" r="5" fill="#e34c26"/>
+<text x="162" y="172" class="label">HTML 24%</text>
+<circle cx="243" cy="168" r="5" fill="#f1e05a"/>
+<text x="253" y="172" class="label">JavaScript 24%</text>
+<circle cx="388" cy="168" r="5" fill="#3572A5"/>
+<text x="398" y="172" class="label">Python 7%</text>
+<circle cx="497" cy="168" r="5" fill="#478CBF"/>
+<text x="507" y="172" class="label">GDShader 0%</text>
 </svg>
