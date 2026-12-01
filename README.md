@@ -1,4 +1,4 @@
-# Hi, I'm Bartosz 👋
+# Hi, I'm Bartosz 
 
 Developer from Białystok, Poland. I build small tools around AI coding assistants and work on side projects in my free time.
 
@@ -13,16 +13,16 @@ Developer from Białystok, Poland. I build small tools around AI coding assistan
 
 | Project | What it does | Built with |
 | --- | --- | --- |
-| 🎬 **[claude-wrapped](https://github.com/Raxu14/claude-wrapped)** | Your Claude Code and Codex stats as an animated, Wrapped-style recap. Runs locally, no login. **[Live demo](https://raxu14.github.io/claude-wrapped/)** | JavaScript, HTML |
-| 🛰️ **[antigravity-discord-presence](https://github.com/Raxu14/antigravity-discord-presence)** | Shows on Discord what you build in Google Antigravity: live agent status, tokens, model and usage limits. Zero dependencies. | JavaScript |
-| 🧪 **[ChemikVsAlchemik](https://github.com/Raxu14/ChemikVsAlchemik)** | My first game: a 2D retro platformer about chemistry, made for a school game jam. In Polish. | Godot, GDScript |
+|  **[claude-wrapped](https://github.com/Raxu14/claude-wrapped)** | Your Claude Code and Codex stats as an animated, Wrapped-style recap. Runs locally, no login. **[Live demo](https://raxu14.github.io/claude-wrapped/)** | JavaScript, HTML |
+|  **[antigravity-discord-presence](https://github.com/Raxu14/antigravity-discord-presence)** | Shows on Discord what you build in Google Antigravity: live agent status, tokens, model and usage limits. Zero dependencies. | JavaScript |
+|  **[ChemikVsAlchemik](https://github.com/Raxu14/ChemikVsAlchemik)** | My first game: a 2D retro platformer about chemistry, made for a school game jam. In Polish. | Godot, GDScript |
 
 ## Together with [MarcelBaka](https://github.com/MarcelBaka)
 
 | Project | What it does | Built with |
 | --- | --- | --- |
-| 🤝 **[ai-presence](https://github.com/MarcelBaka/ai-presence)** | One Discord Rich Presence for Claude Code, Codex and Antigravity. Marcel's project, I contribute to it. | JavaScript |
-| 📚 **polski-na-dzis** 🔒 | An app for learning Polish, from primary to secondary school, with offline lessons. Marcel's project, we work on it together. Private repository. | TypeScript |
+|  **[ai-presence](https://github.com/MarcelBaka/ai-presence)** | One Discord Rich Presence for Claude Code, Codex and Antigravity. Marcel's project, I contribute to it. | JavaScript |
+|  **polski-na-dzis**  | An app for learning Polish, from primary to secondary school, with offline lessons. Marcel's project, we work on it together. Private repository. | TypeScript |
 
 ## Stats
 
