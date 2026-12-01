@@ -65,6 +65,7 @@ def render(user):
             colors[name] = edge["node"]["color"] or "#8b949e"
     total = sum(sizes.values()) or 1
     langs = sorted(sizes.items(), key=lambda kv: kv[1], reverse=True)[:5]
+    langs = [(name, size) for name, size in langs if size / total >= 0.005]  # skip "0%"
 
     width, pad = 420, 20
     parts = []
@@ -89,9 +90,13 @@ def render(user):
         x = pad
         for name, size in langs:
             pct = f"{100 * size / total:.0f}%"
+            item_w = 15 + 9 * len(name) + 40
+            if x > pad and x + item_w > width - pad:  # wrap to the next row
+                x = pad
+                y += 24
             parts.append(f'<circle cx="{x + 5}" cy="{y - 4}" r="5" fill="{colors[name]}"/>')
             parts.append(f'<text x="{x + 15}" y="{y}" class="label">{escape(name)} {pct}</text>')
-            x += 15 + 9 * len(name) + 40
+            x += item_w
         y += 10
 
     height = y + pad - 6
