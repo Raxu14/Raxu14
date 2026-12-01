@@ -14,6 +14,8 @@ Python · TypeScript · JavaScript · HTML · CSS
 
 **[ai-presence](https://github.com/MarcelBaka/ai-presence)** — one Discord Rich Presence for Claude Code, Codex and Antigravity. By MarcelBaka; I contribute to the project.
 
+**polski-na-dzis** (private repository) — an app for learning Polish, from primary to secondary school. Lessons work offline. By MarcelBaka; we work on it together.
+
 ### Stats
 
 <img src="stats.svg" alt="GitHub stats" />
