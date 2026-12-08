@@ -8,25 +8,25 @@
   }
 </style>
 <text x="20" y="34" class="label">Contributions (last year)</text>
-<text x="400" y="34" class="value" text-anchor="end">49</text>
+<text x="400" y="34" class="value" text-anchor="end">79</text>
 <text x="20" y="60" class="label">Public repositories</text>
 <text x="400" y="60" class="value" text-anchor="end">5</text>
 <text x="20" y="86" class="label">Stars earned</text>
-<text x="400" y="86" class="value" text-anchor="end">5</text>
+<text x="400" y="86" class="value" text-anchor="end">6</text>
 <text x="20" y="112" class="label">Followers</text>
 <text x="400" y="112" class="value" text-anchor="end">2</text>
 <clipPath id="bar"><rect x="20" y="144" width="380" height="8" rx="4"/></clipPath>
 <g clip-path="url(#bar)">
-<rect x="20.0" y="144" width="264.7" height="8" fill="#dea584"/>
-<rect x="284.7" y="144" width="46.4" height="8" fill="#355570"/>
-<rect x="331.0" y="144" width="31.5" height="8" fill="#f1e05a"/>
-<rect x="362.6" y="144" width="27.1" height="8" fill="#e34c26"/>
-<rect x="389.6" y="144" width="10.4" height="8" fill="#3572A5"/>
+<rect x="20.0" y="144" width="271.2" height="8" fill="#dea584"/>
+<rect x="291.2" y="144" width="43.7" height="8" fill="#355570"/>
+<rect x="335.0" y="144" width="29.7" height="8" fill="#f1e05a"/>
+<rect x="364.7" y="144" width="25.5" height="8" fill="#e34c26"/>
+<rect x="390.2" y="144" width="9.8" height="8" fill="#3572A5"/>
 </g>
 <circle cx="25" cy="168" r="5" fill="#dea584"/>
-<text x="35" y="172" class="label">Rust 69%</text>
+<text x="35" y="172" class="label">Rust 71%</text>
 <circle cx="116" cy="168" r="5" fill="#355570"/>
-<text x="126" y="172" class="label">GDScript 12%</text>
+<text x="126" y="172" class="label">GDScript 11%</text>
 <circle cx="243" cy="168" r="5" fill="#f1e05a"/>
 <text x="253" y="172" class="label">JavaScript 8%</text>
 <circle cx="25" cy="192" r="5" fill="#e34c26"/>
