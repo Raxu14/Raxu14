@@ -8,17 +8,17 @@
   }
 </style>
 <text x="20" y="34" class="label">Contributions (last year)</text>
-<text x="400" y="34" class="value" text-anchor="end">79</text>
+<text x="400" y="34" class="value" text-anchor="end">89</text>
 <text x="20" y="60" class="label">Public repositories</text>
-<text x="400" y="60" class="value" text-anchor="end">5</text>
+<text x="400" y="60" class="value" text-anchor="end">6</text>
 <text x="20" y="86" class="label">Stars earned</text>
-<text x="400" y="86" class="value" text-anchor="end">7</text>
+<text x="400" y="86" class="value" text-anchor="end">9</text>
 <text x="20" y="112" class="label">Followers</text>
-<text x="400" y="112" class="value" text-anchor="end">2</text>
+<text x="400" y="112" class="value" text-anchor="end">3</text>
 <clipPath id="bar"><rect x="20" y="144" width="380" height="8" rx="4"/></clipPath>
 <g clip-path="url(#bar)">
-<rect x="20.0" y="144" width="271.2" height="8" fill="#dea584"/>
-<rect x="291.2" y="144" width="43.7" height="8" fill="#355570"/>
+<rect x="20.0" y="144" width="271.4" height="8" fill="#dea584"/>
+<rect x="291.4" y="144" width="43.7" height="8" fill="#355570"/>
 <rect x="335.0" y="144" width="29.7" height="8" fill="#f1e05a"/>
 <rect x="364.7" y="144" width="25.5" height="8" fill="#e34c26"/>
 <rect x="390.2" y="144" width="9.8" height="8" fill="#3572A5"/>
