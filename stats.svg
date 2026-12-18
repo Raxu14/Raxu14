@@ -8,9 +8,9 @@
   }
 </style>
 <text x="20" y="34" class="label">Contributions (last year)</text>
-<text x="400" y="34" class="value" text-anchor="end">108</text>
+<text x="400" y="34" class="value" text-anchor="end">109</text>
 <text x="20" y="60" class="label">Public repositories</text>
-<text x="400" y="60" class="value" text-anchor="end">6</text>
+<text x="400" y="60" class="value" text-anchor="end">7</text>
 <text x="20" y="86" class="label">Stars earned</text>
 <text x="400" y="86" class="value" text-anchor="end">10</text>
 <text x="20" y="112" class="label">Followers</text>
